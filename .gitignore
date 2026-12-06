@@ -1,0 +1,19 @@
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.mat~
+
+# Simulink generated files
+slprj/
+sccprj/
+*.slxc
+*_ert_rtw/
+*_grt_rtw/
+
+# Code generation
+codegen/
+
+# Operating system files
+.DS_Store
+Thumbs.db
