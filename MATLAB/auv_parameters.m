@@ -19,3 +19,8 @@ auv.r0 = 0;         % Initial yaw rate (rad/s)
 auv.t_start = 0;
 auv.t_end = 100;
 auv.dt = 0.01;
+
+%% Inital conditions vector 
+auv.x0 = [auv.z0; auv.w0; auv.psi0; auv.r0];
+disp('AUV parameters loaded successfully');
+disp(auv);
